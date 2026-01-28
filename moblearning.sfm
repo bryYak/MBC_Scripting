@@ -1,0 +1,21 @@
+Name "Mob Learning"
+
+-- Basically just a glorified circular buffer
+Every 60 seconds do
+    Input 4 from model_storage SLOTS 0-3
+    Output to mob_input
+FORGET
+    IF model_storage SLOTS 0-3 HAS = 0
+    THEN
+        Input from model_storage SLOTS 4-60
+        OUTPUT to model_storage SLOTS 0-56
+    END
+END
+Every 5 SECONDS do
+    IF clear_chest SLOT 0 HAS = 4 THEN
+    INPUT 2 FROM clear_chest
+    OUTPUT 1 TO EACH a
+    INPUT 2 FROM clear_chest
+    OUTPUT 1 TO EACH b    
+    END
+END
