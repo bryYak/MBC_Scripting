@@ -1,0 +1,39 @@
+Name "Honey Smelter"
+
+every 20 ticks do
+    -- Cloudy Oil (Fluid)
+    if me_storage has < 2000000 fluid:contenttweaker:cloudy_oil and buffer has = 0 then
+        input aoa3:creep_sapling from me_storage
+        output retain 64 aoa3:creep_sapling to buffer
+        input bewitchment:empty_jar from me_storage
+        output retain 64 bewitchment:empty_jar to buffer
+    
+    -- Ebb of Death (Fluid)
+    else if me_storage has < 2000000 fluid:contenttweaker:ebb_of_death and buffer has = 0 then
+        input aoa3:bloodtwister_sapling from me_storage
+        output retain 64 aoa3:bloodtwister_sapling to buffer
+        input bewitchment:empty_jar from me_storage
+        output retain 64 bewitchment:empty_jar to buffer
+    
+    -- Essence of Vitality (Fluid)
+    else if me_storage has < 2000000 fluid:contenttweaker:essence_of_vitality and buffer has = 0 then
+        input aoa3:deep_grass from me_storage
+        output retain 64 aoa3:deep_grass to buffer
+        input bewitchment:empty_jar from me_storage
+        output retain 64 bewitchment:empty_jar to buffer
+
+    -- Liquid Witchraft (Fluid)
+    else if me_storage has < 2000000 fluid:contenttweaker:liquid_witchcraft and buffer has = 0 then
+        input aoa3:creep_grass from me_storage
+        output retain 64 aoa3:creep_grass to buffer
+        input bewitchment:empty_jar from me_storage
+        output retain 64 bewitchment:empty_jar to buffer
+
+    -- Droplet of Wisdom (Fluid)
+    else if me_storage has < 2000000 fluid:contenttweaker:droplet_of_wisdom and buffer has = 0 then
+        input aoa3:shadow_sapling from me_storage
+        output retain 64 aoa3:shadow_sapling to buffer
+        input bewitchment:empty_jar from me_storage
+        output retain 64 bewitchment:empty_jar to buffer
+    end
+end
